@@ -1,20 +1,20 @@
 {
-  "name": "bitarray_hardbyte",
-  "package": "bitarray-hardbyte",
-  "version": "1.0.0",
-  "title": "مكتبة bitarray_hardbyte — مكتبة bitarray للغة APL للغة APL",
-  "description": "مكتبة bitarray للغة APL. كلمات عربية للغة APL تلف حزمة bitarray.",
-  "entry": "bitarray_hardbyte_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bitarray-hardbyte"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bitarray_hardbyte"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bitarray_hardbyte"
+ "name": "bitarray_hardbyte",
+ "package": "bitarray-hardbyte",
+ "version": "1.0.0",
+ "title": "مكتبة bitarray_hardbyte للغة APL",
+ "description": "مكتبة bitarray للغة APL. كلمات عربية للغة APL تلف حزمة bitarray.",
+ "entry": "bitarray_hardbyte_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bitarray-hardbyte"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bitarray_hardbyte"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bitarray_hardbyte"
 }
